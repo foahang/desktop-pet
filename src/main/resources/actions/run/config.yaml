@@ -1,0 +1,10 @@
+# 动作时长，单位毫秒
+time: 200
+# 图片显示大小
+width: 180
+height: 345
+# 下一步动作列表
+nextActions:
+  - run
+  - walk
+  - idle

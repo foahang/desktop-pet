@@ -1,0 +1,8 @@
+# 动作时长，单位毫秒
+time: 1000
+# 图片显示大小
+width: 720
+height: 720
+# 下一步动作列表
+nextActions:
+  - idle
